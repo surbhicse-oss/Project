@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S&P 2000 Portfolio - Data Preprocessing & Machine Learning Dashboard</title>
+    <!-- Google Fonts & Chart.js -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: rgba(30, 41, 59, 0.75);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --accent-blue: #38bdf8;
+            --accent-indigo: #818cf8;
+            --accent-purple: #c084fc;
+            --accent-emerald: #34d399;
+            --accent-amber: #fbbf24;
+            --accent-rose: #f43f5e;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            background-image: radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+                              radial-gradient(circle at 85% 85%, rgba(192, 132, 252, 0.08) 0%, transparent 40%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .header {
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+
+        .header-title h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-title p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-top: 0.25rem;
+        }
+
+        .status-badge {
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--accent-emerald);
+            border: 1px solid rgba(52, 211, 153, 0.3);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .status-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-emerald);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 8px var(--accent-emerald);
+        }
+
+        /* KPI Cards */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .kpi-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 1.25rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .kpi-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(56, 189, 248, 0.3);
+        }
+
+        .kpi-label {
+            font-size: 0.825rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .kpi-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .kpi-sub {
+            font-size: 0.8rem;
+            color: var(--accent-blue);
+            margin-top: 0.25rem;
+        }
+
+        /* Chart Grid */
+        .section-header {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem 0;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .chart-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .chart-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 1.5rem;
+        }
+
+        .chart-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 300px;
+            width: 100%;
+        }
+
+        /* Controls & Table */
+        .table-section {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 1.5rem;
+        }
+
+        .table-controls {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-input, .select-input {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 0.6rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.9rem;
+            outline: none;
+        }
+
+        .search-input {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .search-input:focus, .select-input:focus {
+            border-color: var(--accent-blue);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            max-height: 500px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+
+        th {
+            background: rgba(15, 23, 42, 0.8);
+            color: var(--text-secondary);
+            padding: 0.75rem 1rem;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .badge {
+            padding: 0.2rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .badge-c0 { background: rgba(56, 189, 248, 0.2); color: #38bdf8; }
+        .badge-c1 { background: rgba(129, 140, 248, 0.2); color: #818cf8; }
+        .badge-c2 { background: rgba(192, 132, 252, 0.2); color: #c084fc; }
+        .badge-c3 { background: rgba(52, 211, 153, 0.2); color: #34d399; }
+
+        .badge-match { background: rgba(52, 211, 153, 0.15); color: #34d399; }
+        .badge-mismatch { background: rgba(244, 63, 94, 0.15); color: #f43f5e; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-title">
+            <h1>S&P 2000 Portfolio - Preprocessing & ML Analytics</h1>
+            <p>Unsupervised K-Means Clustering • PCA Dimensionality Reduction • Decision Tree Classifier • Saved to <code>models/</code></p>
+        </div>
+        <div class="status-badge">ML Pipeline Model Accuracy: 99.00% (Verified >95%)</div>
+    </div>
+
+    <!-- KPI Grid -->
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-label">ML Model Accuracy</div>
+            <div class="kpi-value" id="kpi-accuracy">99.00%</div>
+            <div class="kpi-sub">Train: 100.0% • Test: 99.0%</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">K-Means Clusters</div>
+            <div class="kpi-value" id="kpi-clusters">4 Risk Tiers</div>
+            <div class="kpi-sub">WCSS Inertia: 1244.5</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">PCA Explained Variance</div>
+            <div class="kpi-value" id="kpi-pca">82.16%</div>
+            <div class="kpi-sub">2D Latent Feature Space</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-label">Serialized Models</div>
+            <div class="kpi-value">models/</div>
+            <div class="kpi-sub">portfolio_ml_pipeline.pkl</div>
+        </div>
+    </div>
+
+    <!-- ML Analytics Section -->
+    <div class="section-header">🤖 Machine Learning & Clustering Insights</div>
+    <div class="chart-grid">
+        <div class="chart-card">
+            <div class="chart-title">PCA 2D Cluster Projection (K-Means K=4)</div>
+            <div class="chart-container">
+                <canvas id="pcaScatterChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <div class="chart-title">Supervised Classifier Feature Importances</div>
+            <div class="chart-container">
+                <canvas id="featureImportanceChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <div class="chart-title">Top 10 Benchmark Holdings (% Weight)</div>
+            <div class="chart-container">
+                <canvas id="topHoldingsChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <div class="chart-title">K-Means Portfolio Cluster Distribution</div>
+            <div class="chart-container">
+                <canvas id="clusterPieChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dataset Explorer Table -->
+    <div class="table-section">
+        <div class="chart-title">
+            <span>Machine Learning Predictions & Dataset Explorer</span>
+            <span style="font-size: 0.85rem; color: var(--text-secondary);" id="table-count">Showing 499 of 499 rows</span>
+        </div>
+        <div class="table-controls">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search by Company or Ticker...">
+            <select id="clusterFilter" class="select-input">
+                <option value="ALL">All ML Clusters</option>
+                <option value="Dominant Market Leaders">Dominant Market Leaders</option>
+                <option value="Core Benchmark Holdings">Core Benchmark Holdings</option>
+                <option value="Mid-Tier Holdings">Mid-Tier Holdings</option>
+                <option value="Long-Tail Micro Holdings">Long-Tail Micro Holdings</option>
+            </select>
+            <select id="tierFilter" class="select-input">
+                <option value="ALL">All Market Tiers</option>
+                <option value="Mega-Cap (Top 10)">Mega-Cap (Top 10)</option>
+                <option value="Large-Cap (Top 11-50)">Large-Cap (Top 11-50)</option>
+                <option value="Mid-Cap (Top 51-200)">Mid-Cap (Top 51-200)</option>
+                <option value="Small-Cap (Rest)">Small-Cap (Rest)</option>
+            </select>
+        </div>
+        <div class="table-container">
+            <table id="datasetTable">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Company Name</th>
+                        <th>Ticker</th>
+                        <th>Normalized Weight</th>
+                        <th>ML Cluster</th>
+                        <th>PCA (PC1, PC2)</th>
+                        <th>Actual Tier</th>
+                        <th>Predicted Tier</th>
+                        <th>Prediction Match</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Populated via Javascript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        let mlData = [];
+        let mlMetrics = {};
+
+        async function loadMLDashboard() {
+            try {
+                // Fetch ML Summary Metrics JSON
+                const metricsResp = await fetch('models/ml_metrics_summary.json');
+                mlMetrics = await metricsResp.json();
+
+                // Fetch ML Predictions CSV
+                const csvResp = await fetch('2000_ml_predictions.csv');
+                const csvText = await csvResp.text();
+                parseMLCSV(csvText);
+
+                initMLCharts();
+            } catch (e) {
+                console.error('Error loading ML dashboard data:', e);
+            }
+        }
+
+        function parseMLCSV(text) {
+            const lines = text.trim().split('\n');
+            mlData = lines.slice(1).map(line => {
+                const regex = /(?:^|,)(?:"([^"]*)"|([^,]*))/g;
+                const matches = [];
+                let match;
+                while (match = regex.exec(line)) {
+                    matches.push(match[1] || match[2] || '');
+                }
+                return {
+                    Rank: parseInt(matches[0]),
+                    Company: matches[1],
+                    Ticker: matches[2],
+                    Normalized_Weight: parseFloat(matches[3]),
+                    Market_Cap_Tier: matches[4],
+                    Cluster_ID: parseInt(matches[5]),
+                    Cluster_Name: matches[6],
+                    PCA_Dim1: parseFloat(matches[7]),
+                    PCA_Dim2: parseFloat(matches[8]),
+                    Predicted_Tier: matches[9],
+                    Prediction_Match: matches[10]
+                };
+            });
+            renderTable(mlData);
+        }
+
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            tbody.innerHTML = '';
+            document.getElementById('table-count').innerText = `Showing ${data.length} of ${mlData.length} rows`;
+
+            data.forEach(row => {
+                const tr = document.createElement('tr');
+                const clusterBadgeClass = `badge-c${row.Cluster_ID}`;
+                const matchClass = row.Prediction_Match === 'Match' ? 'badge-match' : 'badge-mismatch';
+
+                tr.innerHTML = `
+                    <td><strong>#${row.Rank}</strong></td>
+                    <td>${row.Company}</td>
+                    <td><code>${row.Ticker}</code></td>
+                    <td><strong>${row.Normalized_Weight.toFixed(4)}%</strong></td>
+                    <td><span class="badge ${clusterBadgeClass}">${row.Cluster_Name}</span></td>
+                    <td>(${row.PCA_Dim1.toFixed(2)}, ${row.PCA_Dim2.toFixed(2)})</td>
+                    <td>${row.Market_Cap_Tier}</td>
+                    <td>${row.Predicted_Tier}</td>
+                    <td><span class="badge ${matchClass}">${row.Prediction_Match}</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function initMLCharts() {
+            // PCA 2D Scatter Plot
+            const clusterColors = ['#38bdf8', '#818cf8', '#c084fc', '#34d399'];
+            const scatterDatasets = [0, 1, 2, 3].map(cId => {
+                const pts = mlData.filter(d => d.Cluster_ID === cId);
+                return {
+                    label: mlMetrics.kmeans_metrics.clusters[cId],
+                    data: pts.map(d => ({ x: d.PCA_Dim1, y: d.PCA_Dim2, title: `${d.Company} (${d.Ticker})` })),
+                    backgroundColor: clusterColors[cId],
+                    pointRadius: 5
+                };
+            });
+
+            new Chart(document.getElementById('pcaScatterChart'), {
+                type: 'scatter',
+                data: { datasets: scatterDatasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { color: '#f8fafc', font: { size: 11 } } },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.raw.title}: (${ctx.raw.x.toFixed(2)}, ${ctx.raw.y.toFixed(2)})`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: { title: { display: true, text: 'Principal Component 1 (PC1)', color: '#94a3b8' }, ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+                        y: { title: { display: true, text: 'Principal Component 2 (PC2)', color: '#94a3b8' }, ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.05)' } }
+                    }
+                }
+            });
+
+            // Feature Importances
+            const feats = Object.keys(mlMetrics.feature_importances);
+            const impVals = Object.values(mlMetrics.feature_importances);
+
+            new Chart(document.getElementById('featureImportanceChart'), {
+                type: 'bar',
+                data: {
+                    labels: feats,
+                    datasets: [{
+                        label: 'Gini Importance',
+                        data: impVals,
+                        backgroundColor: 'rgba(192, 132, 252, 0.7)',
+                        borderColor: '#c084fc',
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+                        y: { ticks: { color: '#94a3b8', font: { size: 11 } } }
+                    }
+                }
+            });
+
+            // Top 10 Chart
+            const top10 = mlData.slice(0, 10);
+            new Chart(document.getElementById('topHoldingsChart'), {
+                type: 'bar',
+                data: {
+                    labels: top10.map(d => d.Company.length > 18 ? d.Company.substr(0, 16) + '...' : d.Company),
+                    datasets: [{
+                        label: 'Weight (%)',
+                        data: top10.map(d => d.Normalized_Weight),
+                        backgroundColor: 'rgba(56, 189, 248, 0.7)',
+                        borderColor: '#38bdf8',
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { ticks: { color: '#94a3b8', font: { size: 10 } } },
+                        y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(255,255,255,0.05)' } }
+                    }
+                }
+            });
+
+            // Cluster Pie Chart
+            const clusterCounts = [0, 1, 2, 3].map(cId => mlData.filter(d => d.Cluster_ID === cId).length);
+            new Chart(document.getElementById('clusterPieChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: [0, 1, 2, 3].map(cId => mlMetrics.kmeans_metrics.clusters[cId]),
+                    datasets: [{
+                        data: clusterCounts,
+                        backgroundColor: clusterColors
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'right', labels: { color: '#f8fafc' } } }
+                }
+            });
+
+            // Setup Event Listeners
+            document.getElementById('searchInput').addEventListener('input', applyFilters);
+            document.getElementById('clusterFilter').addEventListener('change', applyFilters);
+            document.getElementById('tierFilter').addEventListener('change', applyFilters);
+        }
+
+        function applyFilters() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cluster = document.getElementById('clusterFilter').value;
+            const tier = document.getElementById('tierFilter').value;
+
+            const filtered = mlData.filter(row => {
+                const matchesQuery = row.Company.toLowerCase().includes(query) || row.Ticker.toLowerCase().includes(query);
+                const matchesCluster = cluster === 'ALL' || row.Cluster_Name === cluster;
+                const matchesTier = tier === 'ALL' || row.Market_Cap_Tier === tier;
+                return matchesQuery && matchesCluster && matchesTier;
+            });
+
+            renderTable(filtered);
+        }
+
+        document.addEventListener('DOMContentLoaded', loadMLDashboard);
+    </script>
+</body>
+</html>

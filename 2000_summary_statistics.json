@@ -1,0 +1,445 @@
+{
+  "dataset_metadata": {
+    "source_file": "2000.csv",
+    "total_records": 499,
+    "null_values_count": 0,
+    "raw_weight_sum": 99.998,
+    "normalized_weight_sum": 99.999997
+  },
+  "statistical_summary": {
+    "mean_weight_pct": 0.200397,
+    "std_dev_pct": 0.415352,
+    "min_weight_pct": 0.003,
+    "q1_weight_pct": 0.029,
+    "median_weight_pct": 0.066,
+    "q3_weight_pct": 0.1655,
+    "max_weight_pct": 4.525,
+    "iqr_pct": 0.1365,
+    "skewness": 5.047331,
+    "outlier_threshold_pct": 0.37025,
+    "outlier_count": 67
+  },
+  "portfolio_concentration": {
+    "top_5_weight_pct": 14.8483,
+    "top_10_weight_pct": 24.2045,
+    "top_20_weight_pct": 37.2367,
+    "top_50_weight_pct": 58.1142,
+    "herfindahl_index_hhi": 0.010613,
+    "effective_number_of_stocks": 94.22
+  },
+  "status_breakdown": {
+    "active": {
+      "count": 493,
+      "weight_pct": 97.99
+    },
+    "delisted": {
+      "count": 3,
+      "weight_pct": 1.924
+    },
+    "private": {
+      "count": 3,
+      "weight_pct": 0.086
+    }
+  },
+  "mergers_and_acquisitions": {
+    "multi_company_ticker_count": 66,
+    "tickers": [
+      {
+        "ticker": "ORCL",
+        "company_count": 4,
+        "consolidated_weight_pct": 3.651072,
+        "companies": "Oracle Corp (1.756%); Sun Microsystems, Inc (1.467%); Siebel Systems, Inc (0.367%); People Soft, Inc (0.061%)"
+      },
+      {
+        "ticker": "PFE",
+        "company_count": 3,
+        "consolidated_weight_pct": 3.449069,
+        "companies": "Pfizer, Inc (2.245%); Pharmacia Corp (0.619%); American Home  Products Corp (0.585%)"
+      },
+      {
+        "ticker": "CSCO",
+        "company_count": 2,
+        "consolidated_weight_pct": 3.185064,
+        "companies": "Cisco Systems, Inc (3.105%); Scientific-Atlanta, Inc (0.080%)"
+      },
+      {
+        "ticker": "T",
+        "company_count": 3,
+        "consolidated_weight_pct": 2.814057,
+        "companies": "SBC Communications, Inc (1.342%); AT&T Corp (0.875%); BellSouth Corp (0.597%)"
+      },
+      {
+        "ticker": "DELL",
+        "company_count": 2,
+        "consolidated_weight_pct": 2.338047,
+        "companies": "EMC Corp (1.708%); Dell Computer Corp (0.630%)"
+      },
+      {
+        "ticker": "VZ",
+        "company_count": 4,
+        "consolidated_weight_pct": 2.259046,
+        "companies": "Verizon Communications (1.045%); WorldCom, Inc (0.690%); Yahoo, Inc (0.393%); Alltel Corp (0.131%)"
+      },
+      {
+        "ticker": "C",
+        "company_count": 2,
+        "consolidated_weight_pct": 2.146043,
+        "companies": "Citigroup, Inc (1.926%); Associates First Capital Corp, Class A (0.220%)"
+      },
+      {
+        "ticker": "AIG",
+        "company_count": 2,
+        "consolidated_weight_pct": 1.910038,
+        "companies": "American International Group, Inc (1.756%); American General Corp (0.154%)"
+      },
+      {
+        "ticker": "MRK",
+        "company_count": 2,
+        "consolidated_weight_pct": 1.898038,
+        "companies": "Merck & Co, Inc (1.358%); Schering-Plough Corp (0.540%)"
+      },
+      {
+        "ticker": "WBD",
+        "company_count": 2,
+        "consolidated_weight_pct": 1.797036,
+        "companies": "America Online, Inc (0.980%); Time Warner, Inc (0.817%)"
+      },
+      {
+        "ticker": "BAC",
+        "company_count": 6,
+        "consolidated_weight_pct": 1.722035,
+        "companies": "Bank of America Corp (0.681%); Merrill Lynch & Co, Inc (0.420%); Fleet Boston Financial Corp (0.279%); MBNA Corp (0.261%); Summit Bancorp (0.047%); Countrywide CreditIndustries, Inc (0.034%)"
+      },
+      {
+        "ticker": "HPQ",
+        "company_count": 4,
+        "consolidated_weight_pct": 1.473029,
+        "companies": "Hewlett-Packard Co (0.766%); Compaq Computer Corp (0.372%); Palm, Inc (0.236%); Mercury Interactive Corp (0.099%)"
+      },
+      {
+        "ticker": "JPM",
+        "company_count": 6,
+        "consolidated_weight_pct": 1.405028,
+        "companies": "Chase Manhattan Corp (0.478%); Banc One Corp (0.352%); JP Morgan & Co, Inc (0.206%); Washington Mutual, Inc (0.170%); Providian Financial Corp (0.144%); Bear Stearns Cos, Inc (0.055%)"
+      },
+      {
+        "ticker": "JNJ",
+        "company_count": 2,
+        "consolidated_weight_pct": 1.109022,
+        "companies": "Johnson & Johnson (1.037%); Alza Corp, Class A (0.072%)"
+      },
+      {
+        "ticker": "AVGO",
+        "company_count": 4,
+        "consolidated_weight_pct": 1.069021,
+        "companies": "VERITAS Software Corp (0.452%); Broadcom Corp, Class A (0.428%); Computer Associates International, Inc (0.118%); LSI Logic Corp (0.071%)"
+      },
+      {
+        "ticker": "WFC",
+        "company_count": 5,
+        "consolidated_weight_pct": 1.048021,
+        "companies": "Wells Fargo & Co (0.599%); First Union Corp (0.251%); Wachovia Corp (0.090%); Golden West Financial Corp (0.066%); SouthTrust Corp (0.042%)"
+      },
+      {
+        "ticker": "PG",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.952019,
+        "companies": "Procter & Gamble Co (0.695%); Gillette Co (0.257%)"
+      },
+      {
+        "ticker": "LUMN",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.879018,
+        "companies": "Qwest Communications Intl, Inc (0.632%); Global Crossing Ltd (0.217%); CenturyTel, Inc (0.030%)"
+      },
+      {
+        "ticker": "TMUS",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.741015,
+        "companies": "Nextel Communications, Inc, Class A (0.281%); Sprint Corp (PCS Group) (0.255%); Sprint Corp (0.205%)"
+      },
+      {
+        "ticker": "CVX",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.739015,
+        "companies": "Chevron Corp (0.441%); Texaco, Inc (0.230%); Unocal Corp (0.068%)"
+      },
+      {
+        "ticker": "JCI",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.729015,
+        "companies": "Tyco Laboratories, Inc (0.692%); Johnson Controls, Inc (0.037%)"
+      },
+      {
+        "ticker": "TXN",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.702014,
+        "companies": "Texas Instruments, Inc (0.646%); National Semiconductor Corp (0.056%)"
+      },
+      {
+        "ticker": "ABT",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.618013,
+        "companies": "Abbott Lab (0.585%); St Jude Medical Center, Inc (0.033%)"
+      },
+      {
+        "ticker": "PEP",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.608013,
+        "companies": "PepsiCo, Inc (0.526%); Quaker Oats Co (0.082%)"
+      },
+      {
+        "ticker": "ADI",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.573012,
+        "companies": "Analog Devices, Inc (0.232%); Maxim Integrated Products, Inc (0.181%); Linear Technology Corp (0.160%)"
+      },
+      {
+        "ticker": "BK",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.509011,
+        "companies": "Bank of New York, Inc (0.328%); Mellon Financial Corp (0.181%)"
+      },
+      {
+        "ticker": "UL",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.390007,
+        "companies": "Unilever NV, (NY Shares) (0.219%); Bestfoods (0.159%); Alberto-Culver Co, Class B (0.012%)"
+      },
+      {
+        "ticker": "DUK",
+        "company_count": 4,
+        "consolidated_weight_pct": 0.387008,
+        "companies": "Duke Energy Corp (0.251%); CP&L, Energy, Inc (0.052%); CINergy Corp (0.042%); Florida Progress Corp (0.042%)"
+      },
+      {
+        "ticker": "COP",
+        "company_count": 4,
+        "consolidated_weight_pct": 0.357008,
+        "companies": "Conoco, Inc, Class B (0.133%); Phillips Petroleum Co (0.126%); Burlington Resources, Inc (0.062%); Tosco Corp (0.036%)"
+      },
+      {
+        "ticker": "USB",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.305006,
+        "companies": "Firstar Corp (0.170%); US Bancorp (0.135%)"
+      },
+      {
+        "ticker": "AMD",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.277005,
+        "companies": "Xilinx, Inc (0.219%); Advanced Micro Devices, Inc (0.058%)"
+      },
+      {
+        "ticker": "PNC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.257005,
+        "companies": "PNC Financial Services Group (0.150%); National City Corp (0.107%)"
+      },
+      {
+        "ticker": "ACI",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.254005,
+        "companies": "Safeway, Inc (0.184%); Albertson's, Inc (0.070%)"
+      },
+      {
+        "ticker": "DXC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.252005,
+        "companies": "Electronic Data Systems Corp (0.154%); Computer Sciences Corp (0.098%)"
+      },
+      {
+        "ticker": "OXY",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.242005,
+        "companies": "Anadarko Petroleum Corp (0.128%); Occidental Petroleum Corp (0.064%); Kerr-McGee Corp (0.050%)"
+      },
+      {
+        "ticker": "FITB",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.231005,
+        "companies": "Fifth Third Bancorp (0.199%); Old Kent Financial Corp (0.032%)"
+      },
+      {
+        "ticker": "DOW",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.224005,
+        "companies": "Dow Chemical Co (0.134%); Rohm & Haas Co (0.050%); Union Carbide Corp (0.040%)"
+      },
+      {
+        "ticker": "BSX",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.224004,
+        "companies": "Guidant Corp (0.171%); Boston Scientific Corp (0.053%)"
+      },
+      {
+        "ticker": "CVS",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.215004,
+        "companies": "CVS Corp (0.144%); Aetna, Inc (0.065%); Longs Drug Stores Corp (0.006%)"
+      },
+      {
+        "ticker": "TFC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.214004,
+        "companies": "SunTrust Banks, Inc (0.120%); BB&T Corp (0.094%)"
+      },
+      {
+        "ticker": "SO",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.179003,
+        "companies": "Southern Co (0.167%); NICOR, Inc (0.012%)"
+      },
+      {
+        "ticker": "EXC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.161004,
+        "companies": "Peco Energy Co (0.082%); Unicom Corp (0.079%)"
+      },
+      {
+        "ticker": "LNC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.128002,
+        "companies": "Lincoln National Corp (0.072%); Jefferson-Pilot Corp (0.056%)"
+      },
+      {
+        "ticker": "KMI",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.127002,
+        "companies": "El Paso Energy Corp (0.113%); Eastern Enterprises (0.014%)"
+      },
+      {
+        "ticker": "IP",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.125002,
+        "companies": "International Paper Co (0.109%); Temple-Inland, Inc (0.016%)"
+      },
+      {
+        "ticker": "RF",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.113003,
+        "companies": "Regions Financial Corp (0.040%); AmSouth Bancorp (0.039%); Union Planters Corp (0.034%)"
+      },
+      {
+        "ticker": "SHLDQ",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.111002,
+        "companies": "Sears, Roebuck & Co (0.088%); K-Mart Corp (0.023%)"
+      },
+      {
+        "ticker": "RTX",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.109003,
+        "companies": "Raytheon Co, Class B (0.077%); Goodrich (BF) Co (The) (0.032%)"
+      },
+      {
+        "ticker": "DHR",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.106002,
+        "companies": "Danaher Corp (0.056%); Tektronix, Inc (0.030%); Pall Corp (0.020%)"
+      },
+      {
+        "ticker": "M",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.099002,
+        "companies": "May Department Stores Co (0.054%); Federated Department Stores, Inc (0.045%)"
+      },
+      {
+        "ticker": "WY",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.094001,
+        "companies": "Weyerhaeuser Co (0.070%); Willamette Industries, Inc (0.024%)"
+      },
+      {
+        "ticker": "NOC",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.090002,
+        "companies": "Northrop Grumman Corp (0.051%); TRW, Inc (0.039%)"
+      },
+      {
+        "ticker": "GOLD",
+        "company_count": 3,
+        "consolidated_weight_pct": 0.084002,
+        "companies": "Barrick Gold Corp (0.048%); Placer Dome, Inc (0.025%); Homestake Mining Co (0.011%)"
+      },
+      {
+        "ticker": "FE",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.081002,
+        "companies": "First Energy Corp (0.049%); GPU, Inc (0.032%)"
+      },
+      {
+        "ticker": "BDX",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.070001,
+        "companies": "Becton, Dickinson & Co (0.053%); CR Bard, Inc (0.017%)"
+      },
+      {
+        "ticker": "IQV",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.063001,
+        "companies": "IMS Health, Inc (0.049%); Quintiles Transnational Corp (0.014%)"
+      },
+      {
+        "ticker": "NGG",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.063001,
+        "companies": "Key Span Corp (0.042%); Niagara Mohawk Holdings, Inc (0.021%)"
+      },
+      {
+        "ticker": "AAL",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.055001,
+        "companies": "AMR Corp (0.039%); US Airways Group, Inc (0.016%)"
+      },
+      {
+        "ticker": "WHR",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.042,
+        "companies": "Whirlpool Corp (0.023%); Maytag Corp (0.019%)"
+      },
+      {
+        "ticker": "MRK.DE",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.041,
+        "companies": "Sigma-Aldrich Corp (0.023%); Millipore Corp (0.018%)"
+      },
+      {
+        "ticker": "SW",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.04,
+        "companies": "Westvaco Corp (0.021%); Mead Corp (0.019%)"
+      },
+      {
+        "ticker": "SWK",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.038,
+        "companies": "Black & Decker Corp (0.022%); Stanley Works (The) (0.016%)"
+      },
+      {
+        "ticker": "FCX",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.036001,
+        "companies": "Phelps Dodge Corp (0.026%); Freeport-McMoran Copper & Gold (0.010%)"
+      },
+      {
+        "ticker": "ASH",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.031,
+        "companies": "Ashland, Inc (0.019%); Hercules, Inc (0.012%)"
+      },
+      {
+        "ticker": "GT",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.028,
+        "companies": "Goodyear Tire & Rubber Co (The) (0.022%); Cooper Tire & Rubber Co (0.006%)"
+      },
+      {
+        "ticker": "PHM",
+        "company_count": 2,
+        "consolidated_weight_pct": 0.025,
+        "companies": "Centex Corp (0.015%); Pulte Corp (0.010%)"
+      }
+    ]
+  }
+}

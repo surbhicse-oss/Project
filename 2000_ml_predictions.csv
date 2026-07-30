@@ -1,0 +1,500 @@
+Rank,Company,Ticker,Normalized_Weight,Market_Cap_Tier,Cluster_ID,Cluster_Name,PCA_Dim1,PCA_Dim2,Predicted_Tier,Prediction_Match
+1,General Electric Co,GE,4.525091,Mega-Cap (Top 10),2,Mid-Tier Holdings,-13.26,0.9412,Mega-Cap (Top 10),Match
+2,"Cisco Systems, Inc",CSCO,3.105062,Mega-Cap (Top 10),2,Mid-Tier Holdings,-9.9531,1.9425,Mega-Cap (Top 10),Match
+3,Microsoft Corp,MSFT,2.51405,Mega-Cap (Top 10),2,Mid-Tier Holdings,-8.5757,1.7421,Mega-Cap (Top 10),Match
+4,Exxon Mobil Corp,XOM,2.459049,Mega-Cap (Top 10),2,Mid-Tier Holdings,-8.4772,0.877,Mega-Cap (Top 10),Match
+5,"Pfizer, Inc",PFE,2.245045,Mega-Cap (Top 10),2,Mid-Tier Holdings,-7.9216,0.8565,Mega-Cap (Top 10),Match
+6,Intel Corp,INTC,2.210044,Mega-Cap (Top 10),2,Mid-Tier Holdings,-7.7001,1.658,Mega-Cap (Top 10),Match
+7,"Citigroup, Inc",C,1.926039,Mega-Cap (Top 10),2,Mid-Tier Holdings,-7.2715,-0.947,Mega-Cap (Top 10),Match
+8,Oracle Corp,ORCL,1.756035,Mega-Cap (Top 10),2,Mid-Tier Holdings,-6.5883,1.4392,Mega-Cap (Top 10),Match
+9,"American International Group, Inc",AIG,1.756035,Mega-Cap (Top 10),2,Mid-Tier Holdings,-6.7177,0.2923,Mega-Cap (Top 10),Match
+10,EMC Corp,DELL,1.708034,Mega-Cap (Top 10),2,Mid-Tier Holdings,-6.3717,1.4579,Mega-Cap (Top 10),Match
+11,"Wal-Mart Stores, Inc",WMT,1.702034,Large-Cap (Top 11-50),2,Mid-Tier Holdings,-6.4446,0.4621,Large-Cap (Top 11-50),Match
+12,International Business Machines Corp,IBM,1.569031,Large-Cap (Top 11-50),2,Mid-Tier Holdings,-6.17,0.1561,Large-Cap (Top 11-50),Match
+13,"Sun Microsystems, Inc",ORCL,1.467029,Large-Cap (Top 11-50),2,Mid-Tier Holdings,-5.7495,1.1455,Large-Cap (Top 11-50),Match
+14,Nortel Networks Corp,DELISTED,1.409028,Large-Cap (Top 11-50),3,Long-Tail Micro Holdings,-4.9426,10.6306,Large-Cap (Top 11-50),Match
+15,"Merck & Co, Inc",MRK,1.358027,Large-Cap (Top 11-50),2,Mid-Tier Holdings,-5.4744,0.3799,Large-Cap (Top 11-50),Match
+16,"SBC Communications, Inc",T,1.342027,Large-Cap (Top 11-50),2,Mid-Tier Holdings,-5.595,-1.3637,Large-Cap (Top 11-50),Match
+17,Coca-Cola Co,KO,1.083022,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.8277,-0.5018,Large-Cap (Top 11-50),Match
+18,Verizon Communications,VZ,1.045021,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.7517,-0.6734,Large-Cap (Top 11-50),Match
+19,Johnson & Johnson,JNJ,1.037021,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.6011,0.2037,Large-Cap (Top 11-50),Match
+20,Royal Dutch Petroleum Co,SHEL,1.02002,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.4825,0.8928,Large-Cap (Top 11-50),Match
+21,"America Online, Inc",WBD,0.98002,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.4158,0.1452,Large-Cap (Top 11-50),Match
+22,"Home Depot, Inc (The)",HD,0.974019,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.462,-0.6955,Large-Cap (Top 11-50),Match
+23,Bristol-Myers Squibb Co,BMY,0.889018,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.1587,0.0418,Large-Cap (Top 11-50),Match
+24,AT&T Corp,T,0.875018,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.1964,-1.362,Large-Cap (Top 11-50),Match
+25,"Time Warner, Inc",WBD,0.817016,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.9009,0.116,Large-Cap (Top 11-50),Match
+26,"Morgan Stanley, Dean Witter, Discover and Co",MS,0.815016,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-4.0761,-1.1219,Large-Cap (Top 11-50),Match
+27,"Lucent Technologies, Inc",NOK,0.808016,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.8665,-0.0135,Large-Cap (Top 11-50),Match
+28,Hewlett-Packard Co,HPQ,0.766015,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.7123,0.0596,Large-Cap (Top 11-50),Match
+29,Lilly (Eli) & Co,LLY,0.727015,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.5835,0.0727,Large-Cap (Top 11-50),Match
+30,"Viacom, Inc",PSKY,0.703014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.3996,0.9439,Large-Cap (Top 11-50),Match
+31,JDS Uniphase Corp,VIAV,0.700014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.3976,0.8494,Large-Cap (Top 11-50),Match
+32,Procter & Gamble Co,PG,0.695014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.5325,-0.796,Large-Cap (Top 11-50),Match
+33,"Corning, Inc",GLW,0.693014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.3959,0.1152,Large-Cap (Top 11-50),Match
+34,"Tyco Laboratories, Inc",JCI,0.692014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.417,-0.04,Large-Cap (Top 11-50),Match
+35,"WorldCom, Inc",VZ,0.690014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.4311,-0.7094,Large-Cap (Top 11-50),Match
+36,Bank of America Corp,BAC,0.681014,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.3389,-0.0162,Large-Cap (Top 11-50),Match
+37,"Texas Instruments, Inc",TXN,0.646013,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.238,-0.0625,Large-Cap (Top 11-50),Match
+38,American Express Co,AXP,0.641013,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.1923,-0.0196,Large-Cap (Top 11-50),Match
+39,"Qwest Communications Intl, Inc",LUMN,0.632013,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.1188,0.6124,Large-Cap (Top 11-50),Match
+40,Disney (Walt) Co (The),DIS,0.631013,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.1414,-0.0719,Large-Cap (Top 11-50),Match
+41,Dell Computer Corp,DELL,0.630013,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.0222,0.7937,Large-Cap (Top 11-50),Match
+42,Pharmacia Corp,PFE,0.619012,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.0366,0.0439,Large-Cap (Top 11-50),Match
+43,Wells Fargo & Co,WFC,0.599012,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.9747,0.0039,Large-Cap (Top 11-50),Match
+44,BellSouth Corp,T,0.597012,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-3.1018,-1.5785,Large-Cap (Top 11-50),Match
+45,American Home  Products Corp,PFE,0.585012,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.9548,-0.1881,Large-Cap (Top 11-50),Match
+46,Abbott Lab,ABT,0.585012,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.857,0.0874,Large-Cap (Top 11-50),Match
+47,Fannie Mae,FNMA,0.572011,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.7251,0.8867,Large-Cap (Top 11-50),Match
+48,"Amgen, Inc",AMGN,0.569011,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.6996,0.8846,Large-Cap (Top 11-50),Match
+49,Schering-Plough Corp,MRK,0.540011,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.7292,-0.0875,Large-Cap (Top 11-50),Match
+50,"PepsiCo, Inc",PEP,0.526011,Large-Cap (Top 11-50),1,Core Benchmark Holdings,-2.6394,0.0288,Mid-Cap (Top 51-200),Mismatch
+51,"Philip Morris Cos, Inc",PM,0.525011,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.7444,-0.9317,Mid-Cap (Top 51-200),Match
+52,Enron Corp,DELISTED,0.51001,Mid-Cap (Top 51-200),3,Long-Tail Micro Holdings,-1.8448,10.3544,Mid-Cap (Top 51-200),Match
+53,"Medtronic, Inc",MDT,0.49201,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.5072,-0.0182,Mid-Cap (Top 51-200),Match
+54,"Motorola, Inc",MSI,0.48301,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.4626,-0.0073,Mid-Cap (Top 51-200),Match
+55,Chase Manhattan Corp,JPM,0.47801,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.4646,-0.1175,Mid-Cap (Top 51-200),Match
+56,VERITAS Software Corp,AVGO,0.452009,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.3019,0.6616,Mid-Cap (Top 51-200),Match
+57,Boeing Co,BA,0.448009,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.3825,-0.7678,Mid-Cap (Top 51-200),Match
+58,Chevron Corp,CVX,0.441009,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.282,-0.0117,Mid-Cap (Top 51-200),Match
+59,"Broadcom Corp, Class A",AVGO,0.428009,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.1956,0.6346,Mid-Cap (Top 51-200),Match
+60,"Merrill Lynch & Co, Inc",BAC,0.420008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.2432,-0.1903,Mid-Cap (Top 51-200),Match
+61,"QUALCOMM, Inc",QCOM,0.419008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.1025,0.7679,Mid-Cap (Top 51-200),Match
+62,"Yahoo, Inc",VZ,0.393008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.1601,-0.8083,Mid-Cap (Top 51-200),Match
+63,Schwab (Charles) Corp,SCHW,0.384008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.0101,0.63,Mid-Cap (Top 51-200),Match
+64,"Applied Materials, Inc",AMAT,0.380008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.99,0.6125,Mid-Cap (Top 51-200),Match
+65,Ford Motor Co,F,0.377008,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.1679,-1.668,Mid-Cap (Top 51-200),Match
+66,Schlumberger Ltd,SLB,0.372007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.9943,-0.1053,Mid-Cap (Top 51-200),Match
+67,Compaq Computer Corp,HPQ,0.372007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.9996,-0.1672,Mid-Cap (Top 51-200),Match
+68,"Siebel Systems, Inc",ORCL,0.367007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.8881,0.6514,Mid-Cap (Top 51-200),Match
+69,Banc One Corp,JPM,0.352007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.884,-0.0686,Mid-Cap (Top 51-200),Match
+70,"Du Pont (EI) de Nemours& Co, Inc",DD,0.344007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-2.012,-1.1696,Mid-Cap (Top 51-200),Match
+71,"Automatic Data Processing, Inc",ADP,0.333007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.8781,-0.338,Mid-Cap (Top 51-200),Match
+72,"Bank of New York, Inc",BK,0.328007,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.891,-1.0078,Mid-Cap (Top 51-200),Match
+73,McDonald's Corp,MCD,0.316006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.7361,-0.1151,Mid-Cap (Top 51-200),Match
+74,"Network Appliance, Inc",NTAP,0.309006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.6544,0.58,Mid-Cap (Top 51-200),Match
+75,"Anheuser-Busch Cos, Inc",BUD,0.303006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.7089,-0.2438,Mid-Cap (Top 51-200),Match
+76,Walgreen Co,WBA,0.303006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.6449,-0.0599,Mid-Cap (Top 51-200),Match
+77,Freddie Mac,FMCC,0.299006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.5417,0.7439,Mid-Cap (Top 51-200),Match
+78,"Comcast Corp, Class A",CMCSA,0.293006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.4766,1.3934,Mid-Cap (Top 51-200),Match
+79,Minnesota Mining &Manufacturing Co,MMM,0.286006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.6608,-0.4206,Mid-Cap (Top 51-200),Match
+80,"Marsh & McLennan Cos, Inc",MRSH,0.285006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.5276,0.5225,Mid-Cap (Top 51-200),Match
+81,"Nextel Communications, Inc, Class A",TMUS,0.281006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.5488,0.3671,Mid-Cap (Top 51-200),Match
+82,Fleet Boston Financial Corp,BAC,0.279006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.5764,-0.3168,Mid-Cap (Top 51-200),Match
+83,General Motors Corp,GM,0.276006,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.6007,-1.0011,Mid-Cap (Top 51-200),Match
+84,"Clear Channel Communications, Inc",IHRT,0.262005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.447,0.3897,Mid-Cap (Top 51-200),Match
+85,MBNA Corp,BAC,0.261005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.4073,-0.0481,Mid-Cap (Top 51-200),Match
+86,United Technologies Corp,UAL,0.259005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.4575,-0.2795,Mid-Cap (Top 51-200),Match
+87,Gillette Co,PG,0.257005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.4633,-0.8865,Mid-Cap (Top 51-200),Match
+88,Sprint Corp (PCS Group),TMUS,0.255005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.3407,0.5395,Mid-Cap (Top 51-200),Match
+89,First Union Corp,WFC,0.251005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.3664,-0.1604,Mid-Cap (Top 51-200),Match
+90,Duke Energy Corp,DUK,0.251005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.357,-0.1607,Mid-Cap (Top 51-200),Match
+91,AES Corp,AES,0.248005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.3019,-0.0392,Mid-Cap (Top 51-200),Match
+92,Kimberly-Clark Corp,KMB,0.238005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.307,-0.2121,Mid-Cap (Top 51-200),Match
+93,"Palm, Inc",HPQ,0.236005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2466,-0.0595,Mid-Cap (Top 51-200),Match
+94,"Analog Devices, Inc",ADI,0.232005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.268,-0.2148,Mid-Cap (Top 51-200),Match
+95,"Texaco, Inc",CVX,0.230005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2166,-0.0929,Mid-Cap (Top 51-200),Match
+96,Emerson Electric Co,EMR,0.227005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2327,-0.217,Mid-Cap (Top 51-200),Match
+97,"Honeywell International, Inc",HON,0.226005,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2603,-0.3558,Mid-Cap (Top 51-200),Match
+98,"Associates First Capital Corp, Class A",C,0.220004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.4341,-2.1231,Mid-Cap (Top 51-200),Match
+99,"Xilinx, Inc",AMD,0.219004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.1426,-0.0977,Mid-Cap (Top 51-200),Match
+100,"Unilever NV, (NY Shares)",UL,0.219004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2715,-1.1032,Mid-Cap (Top 51-200),Match
+101,Solectron Corp,FLEX,0.219004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.059,0.6615,Mid-Cap (Top 51-200),Match
+102,Global Crossing Ltd,LUMN,0.217004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0654,0.5839,Mid-Cap (Top 51-200),Match
+103,Colgate-Palmolive Co,CL,0.216004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.2173,-1.0434,Mid-Cap (Top 51-200),Match
+104,"Household International, Inc",HSBC,0.213004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0739,0.4438,Mid-Cap (Top 51-200),Match
+105,"JP Morgan & Co, Inc",JPM,0.206004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0796,-0.2263,Mid-Cap (Top 51-200),Match
+106,Sprint Corp,TMUS,0.205004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9525,0.7017,Mid-Cap (Top 51-200),Match
+107,"Micron Technology, Inc",MU,0.203004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.1452,-1.0795,Mid-Cap (Top 51-200),Match
+108,Allstate Corp,ALL,0.202004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0136,-0.1361,Mid-Cap (Top 51-200),Match
+109,Seagram Co Ltd (The),VIVHY,0.199004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.8658,1.3665,Mid-Cap (Top 51-200),Match
+110,Fifth Third Bancorp,FITB,0.199004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9331,0.5761,Mid-Cap (Top 51-200),Match
+111,"Cardinal Health, Inc",CAH,0.193004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9866,-0.2473,Mid-Cap (Top 51-200),Match
+112,PE Corp - PE Biosystems Group,TMO,0.193004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0186,-0.3856,Mid-Cap (Top 51-200),Match
+113,Target Corp,TGT,0.186004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.904,-0.1118,Mid-Cap (Top 51-200),Match
+114,"Baxter International, Inc",BAX,0.184004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9506,-0.3276,Mid-Cap (Top 51-200),Match
+115,"Safeway, Inc",ACI,0.184004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.8853,-0.1281,Mid-Cap (Top 51-200),Match
+116,Mellon Financial Corp,BK,0.181004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9856,-1.0731,Mid-Cap (Top 51-200),Match
+117,"Maxim Integrated Products, Inc",ADI,0.181004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.9382,-0.4058,Mid-Cap (Top 51-200),Match
+118,"Agilent Technologies, Inc",A,0.176004,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-1.0482,-1.9422,Mid-Cap (Top 51-200),Match
+119,"Alcoa, Inc",AA,0.174003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.8865,-0.907,Mid-Cap (Top 51-200),Match
+120,Halliburton Co,HAL,0.173003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.813,-0.1631,Mid-Cap (Top 51-200),Match
+121,Guidant Corp,BSX,0.171003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7888,-0.1332,Mid-Cap (Top 51-200),Match
+122,"Washington Mutual, Inc",JPM,0.170003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.8218,-0.2872,Mid-Cap (Top 51-200),Match
+123,Firstar Corp,USB,0.170003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7701,-0.1337,Mid-Cap (Top 51-200),Match
+124,Southern Co,SO,0.167003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.8259,-0.9251,Mid-Cap (Top 51-200),Match
+125,State Street Corp,STT,0.166003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7615,-0.212,Mid-Cap (Top 51-200),Match
+126,HCA-The Healthcare Co,HCA,0.165003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.768,-0.2739,Mid-Cap (Top 51-200),Match
+127,Linear Technology Corp,ADI,0.160003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7445,-0.291,Mid-Cap (Top 51-200),Match
+128,Bestfoods,UL,0.159003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7554,-0.8974,Mid-Cap (Top 51-200),Match
+129,Northern Trust Corp,NTRS,0.156003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.6206,0.5593,Mid-Cap (Top 51-200),Match
+130,"Tellabs, Inc",TLAB,0.155003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5784,0.6664,Mid-Cap (Top 51-200),Match
+131,American General Corp,AIG,0.154003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.6869,-0.2779,Mid-Cap (Top 51-200),Match
+132,"Paychex, Inc",PAYX,0.154003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5603,0.6659,Mid-Cap (Top 51-200),Match
+133,Electronic Data Systems Corp,DXC,0.154003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.7042,-0.3855,Mid-Cap (Top 51-200),Match
+134,Altera Corp,ALTR,0.151003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5293,0.6802,Mid-Cap (Top 51-200),Match
+135,PNC Financial Services Group,PNC,0.150003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.6734,-0.3869,Mid-Cap (Top 51-200),Match
+136,Kohl's Corp,KSS,0.149003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5869,-0.1262,Mid-Cap (Top 51-200),Match
+137,Kroger Co,KR,0.149003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.651,-0.9012,Mid-Cap (Top 51-200),Match
+138,"Williams Cos, Inc (The)",WMB,0.148003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.6223,-0.3109,Mid-Cap (Top 51-200),Match
+139,"Adobe Systems, Inc",ADBE,0.148003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5136,0.5715,Mid-Cap (Top 51-200),Match
+140,"ADC Telecommunications, Inc",TEL,0.145003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.6135,-0.3734,Mid-Cap (Top 51-200),Match
+141,Providian Financial Corp,JPM,0.144003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5891,-0.3277,Mid-Cap (Top 51-200),Match
+142,CVS Corp,CVS,0.144003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5115,-0.082,Mid-Cap (Top 51-200),Match
+143,"Lehman Brothers Holdings, Inc",LEHKQ,0.142003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4296,1.2062,Mid-Cap (Top 51-200),Match
+144,Sara Lee Corp,TSN,0.140003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.5027,-0.1601,Mid-Cap (Top 51-200),Match
+145,"Gap, Inc (The)",GAP,0.136003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4825,-0.1768,Mid-Cap (Top 51-200),Match
+146,"Lowes Cos, Inc",LOW,0.136003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4761,-0.1768,Mid-Cap (Top 51-200),Match
+147,US Bancorp,USB,0.135003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4474,-0.1157,Mid-Cap (Top 51-200),Match
+148,Dow Chemical Co,DOW,0.134003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4586,-0.1928,Mid-Cap (Top 51-200),Match
+149,"Aflac, Inc",AFL,0.134003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.43,-0.116,Mid-Cap (Top 51-200),Match
+150,"Illinois Tool Works, Inc",ITW,0.133003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4812,-0.3313,Mid-Cap (Top 51-200),Match
+151,"Conoco, Inc, Class B",COP,0.133003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4571,-0.2699,Mid-Cap (Top 51-200),Match
+152,Alltel Corp,VZ,0.131003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4813,-0.938,Mid-Cap (Top 51-200),Match
+153,"Comverse Technology, Inc",MAANA,0.130003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2888,1.279,Mid-Cap (Top 51-200),Match
+154,CIGNA Corp,CI,0.130003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4597,-0.923,Mid-Cap (Top 51-200),Match
+155,"MedImmune, Inc",AZN,0.128003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.382,-0.1794,Mid-Cap (Top 51-200),Match
+156,Anadarko Petroleum Corp,OXY,0.128003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4158,-0.3176,Mid-Cap (Top 51-200),Match
+157,First Data Corp,FI,0.128003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4538,-1.0004,Mid-Cap (Top 51-200),Match
+158,"United Health Group, Inc",UNH,0.127003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4031,-0.3332,Mid-Cap (Top 51-200),Match
+159,Coastal Corp,EP,0.126003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.4187,-0.9549,Mid-Cap (Top 51-200),Match
+160,Phillips Petroleum Co,COP,0.126003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.3727,-0.2874,Mid-Cap (Top 51-200),Match
+161,Hartford Financial Services Group,HIG,0.125003,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.415,-0.472,Mid-Cap (Top 51-200),Match
+162,Costco Wholesale Corp,COST,0.124002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2711,0.5177,Mid-Cap (Top 51-200),Match
+163,"Seagate Technology, Inc",STX,0.123002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.3488,-0.319,Mid-Cap (Top 51-200),Match
+164,SYSCO Corp,SYY,0.123002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.285,-0.1194,Mid-Cap (Top 51-200),Match
+165,"Gateway 2000, Inc",ACER,0.120002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2157,0.5779,Mid-Cap (Top 51-200),Match
+166,"SunTrust Banks, Inc",TFC,0.120002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2983,-0.2585,Mid-Cap (Top 51-200),Match
+167,Carnival Corp,CCL,0.118002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2559,-0.1669,Mid-Cap (Top 51-200),Match
+168,"Computer Associates International, Inc",AVGO,0.118002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2811,0.2549,Mid-Cap (Top 51-200),Match
+169,"Harley-Davidson, Inc",HOG,0.116002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2651,-0.275,Mid-Cap (Top 51-200),Match
+170,El Paso Energy Corp,KMI,0.113002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2397,-0.2605,Mid-Cap (Top 51-200),Match
+171,"Gannett Co, Inc",GCI,0.112002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.211,-0.1993,Mid-Cap (Top 51-200),Match
+172,Lockheed Martin Corp,LMT,0.112002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2274,-0.276,Mid-Cap (Top 51-200),Match
+173,Sanmina Corp,SANM,0.111002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1012,0.6522,Mid-Cap (Top 51-200),Match
+174,Chubb Corp,CB,0.110002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.241,-0.9287,Mid-Cap (Top 51-200),Match
+175,"Dominion Resources, Inc",D,0.110002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.3727,-1.9339,Mid-Cap (Top 51-200),Match
+176,International Paper Co,IP,0.109002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2776,-1.1131,Mid-Cap (Top 51-200),Match
+177,"Reliant Energy, Inc",NRG,0.109002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1788,-0.2613,Mid-Cap (Top 51-200),Match
+178,Capital One Financial Corp,COF,0.109002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.2041,-0.3688,Mid-Cap (Top 51-200),Match
+179,Tribune Co,NXST,0.107002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,-0.0372,0.682,Mid-Cap (Top 51-200),Match
+180,National City Corp,PNC,0.107002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1468,-0.2464,Mid-Cap (Top 51-200),Match
+181,Heinz (HJ) Co,KHC,0.104002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1031,-0.1705,Mid-Cap (Top 51-200),Match
+182,"Best Buy Co, Inc",BBY,0.104002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1108,-0.2165,Mid-Cap (Top 51-200),Match
+183,"Omnicom Group, Inc",OMC,0.102002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1034,-0.2477,Mid-Cap (Top 51-200),Match
+184,FedEx Corp,FDX,0.102002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,-0.0623,-0.1248,Mid-Cap (Top 51-200),Match
+185,Eastman Kodak Co,KODK,0.101002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0017,0.5885,Mid-Cap (Top 51-200),Match
+186,"American Electric Power Co, Inc",AEP,0.100002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1336,-0.4477,Mid-Cap (Top 51-200),Match
+187,General Dynamics Corp,GD,0.100002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.1635,-1.0997,Mid-Cap (Top 51-200),Match
+188,Mercury Interactive Corp,HPQ,0.099002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.0861,-0.3403,Mid-Cap (Top 51-200),Match
+189,"Transocean Sedco Forex, Inc",RIG,0.098002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.0884,-0.3866,Mid-Cap (Top 51-200),Match
+190,"McGraw-Hill, Inc",SPGI,0.098002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0456,0.588,Mid-Cap (Top 51-200),Match
+191,Computer Sciences Corp,DXC,0.098002,Mid-Cap (Top 51-200),1,Core Benchmark Holdings,-0.0554,-0.3097,Mid-Cap (Top 51-200),Match
+192,"Baker Hughes, Inc",BKR,0.097002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,-0.0222,-0.2331,Mid-Cap (Top 51-200),Match
+193,Radio Shack Corp,RSHCQ,0.096002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.1528,1.3934,Mid-Cap (Top 51-200),Match
+194,Southwest Airlines Co,LUV,0.096002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,-0.0236,-0.2947,Mid-Cap (Top 51-200),Match
+195,BB&T Corp,TFC,0.094002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0464,-0.1109,Mid-Cap (Top 51-200),Match
+196,"Caterpillar, Inc",CAT,0.093002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0263,-0.2186,Mid-Cap (Top 51-200),Match
+197,"FPL Group, Inc",NEE,0.093002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0405,-0.1878,Mid-Cap (Top 51-200),Match
+198,Tenet Healthcare Corp,THC,0.091002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0263,-0.2957,Mid-Cap (Top 51-200),Match
+199,Wachovia Corp,WFC,0.090002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.0729,-0.173,Mid-Cap (Top 51-200),Match
+200,"Sears, Roebuck & Co",SHLDQ,0.088002,Mid-Cap (Top 51-200),0,Dominant Market Leaders,0.2228,1.3457,Mid-Cap (Top 51-200),Match
+201,Keycorp,KEY,0.087002,Small-Cap (Rest),0,Dominant Market Leaders,0.1276,-0.0815,Small-Cap (Rest),Match
+202,"Nike, Inc, Class B",NKE,0.087002,Small-Cap (Rest),0,Dominant Market Leaders,0.084,-0.2503,Small-Cap (Rest),Match
+203,Campbell Soup Co,CPB,0.087002,Small-Cap (Rest),0,Dominant Market Leaders,0.098,-0.2195,Small-Cap (Rest),Match
+204,"Allergan Pharmaceuticals, Inc",ABBV,0.087002,Small-Cap (Rest),0,Dominant Market Leaders,0.1252,0.3866,Small-Cap (Rest),Match
+205,"Waste Management, Inc",WM,0.086002,Small-Cap (Rest),0,Dominant Market Leaders,0.0123,-1.102,Small-Cap (Rest),Match
+206,"Franklin Resources, Inc",BEN,0.086002,Small-Cap (Rest),0,Dominant Market Leaders,0.0884,-0.327,Small-Cap (Rest),Match
+207,"Molex, Inc",KOCH,0.085002,Small-Cap (Rest),0,Dominant Market Leaders,0.237,0.6782,Small-Cap (Rest),Match
+208,"St Paul Cos, Inc",TRV,0.084002,Small-Cap (Rest),0,Dominant Market Leaders,0.1418,-0.2198,Small-Cap (Rest),Match
+209,TXU Corp,VST,0.083002,Small-Cap (Rest),0,Dominant Market Leaders,0.1885,-0.0971,Small-Cap (Rest),Match
+210,Quaker Oats Co,PEP,0.082002,Small-Cap (Rest),0,Dominant Market Leaders,0.1731,-0.1894,Small-Cap (Rest),Match
+211,"General Mills, Inc",GIS,0.082002,Small-Cap (Rest),0,Dominant Market Leaders,0.1604,-0.2507,Small-Cap (Rest),Match
+212,"Interpublic Group of Cos, Inc",IPG,0.082002,Small-Cap (Rest),0,Dominant Market Leaders,0.1166,-0.4195,Small-Cap (Rest),Match
+213,Peco Energy Co,EXC,0.082002,Small-Cap (Rest),0,Dominant Market Leaders,0.1882,-0.1891,Small-Cap (Rest),Match
+214,"Pitney Bowes, Inc",PBI,0.081002,Small-Cap (Rest),0,Dominant Market Leaders,0.1862,-0.2353,Small-Cap (Rest),Match
+215,"Scientific-Atlanta, Inc",CSCO,0.080002,Small-Cap (Rest),0,Dominant Market Leaders,0.2506,0.4781,Small-Cap (Rest),Match
+216,Aon Corp,AON,0.080002,Small-Cap (Rest),0,Dominant Market Leaders,0.2424,-0.0971,Small-Cap (Rest),Match
+217,Xerox Corp,XRX,0.080002,Small-Cap (Rest),0,Dominant Market Leaders,0.2385,-0.1277,Small-Cap (Rest),Match
+218,"ConAgra, Inc",CAG,0.079002,Small-Cap (Rest),0,Dominant Market Leaders,0.2409,-0.1585,Small-Cap (Rest),Match
+219,Unicom Corp,EXC,0.079002,Small-Cap (Rest),0,Dominant Market Leaders,0.2503,-0.1431,Small-Cap (Rest),Match
+220,"Paine Webber Group, Inc",UBS,0.079002,Small-Cap (Rest),0,Dominant Market Leaders,0.202,-0.3272,Small-Cap (Rest),Match
+221,Kellogg Co,KLG,0.078002,Small-Cap (Rest),0,Dominant Market Leaders,0.2711,-0.1277,Small-Cap (Rest),Match
+222,"Avon Products, Inc",NTCO,0.077002,Small-Cap (Rest),0,Dominant Market Leaders,0.3267,0.555,Small-Cap (Rest),Match
+223,"Stilwell Financial, Inc",JNS,0.077002,Small-Cap (Rest),0,Dominant Market Leaders,0.2296,-0.3273,Small-Cap (Rest),Match
+224,"Raytheon Co, Class B",RTX,0.077002,Small-Cap (Rest),0,Dominant Market Leaders,0.2479,-0.2812,Small-Cap (Rest),Match
+225,"Public Service Enterprise, Inc",PEG,0.077002,Small-Cap (Rest),0,Dominant Market Leaders,0.2084,-0.4346,Small-Cap (Rest),Match
+226,Union Pacific Corp,UNP,0.077002,Small-Cap (Rest),0,Dominant Market Leaders,0.2665,-0.2502,Small-Cap (Rest),Match
+227,Dover Corp,DOV,0.076002,Small-Cap (Rest),0,Dominant Market Leaders,0.3135,-0.1275,Small-Cap (Rest),Match
+228,"Limited, Inc (The)",BBWI,0.075002,Small-Cap (Rest),0,Dominant Market Leaders,0.3692,0.5552,Small-Cap (Rest),Match
+229,PG&E Corp,PCG,0.074001,Small-Cap (Rest),0,Dominant Market Leaders,0.3408,-0.1124,Small-Cap (Rest),Match
+230,Nabisco Group Holdings Corp,MDLZ,0.074001,Small-Cap (Rest),0,Dominant Market Leaders,0.3455,0.417,Small-Cap (Rest),Match
+231,Clorox Co,CLX,0.074001,Small-Cap (Rest),0,Dominant Market Leaders,0.3505,-0.1121,Small-Cap (Rest),Match
+232,"Xcel Energy, Inc",XEL,0.073001,Small-Cap (Rest),0,Dominant Market Leaders,0.3309,-0.2197,Small-Cap (Rest),Match
+233,"Conexant Systems, Inc",SYNA,0.073001,Small-Cap (Rest),0,Dominant Market Leaders,0.3933,0.5093,Small-Cap (Rest),Match
+234,"Comerica, Inc",CMA,0.073001,Small-Cap (Rest),0,Dominant Market Leaders,0.3538,-0.1734,Small-Cap (Rest),Match
+235,Lincoln National Corp,LNC,0.072001,Small-Cap (Rest),0,Dominant Market Leaders,0.3299,-0.2963,Small-Cap (Rest),Match
+236,"Alza Corp, Class A",JNJ,0.072001,Small-Cap (Rest),0,Dominant Market Leaders,0.348,-0.2501,Small-Cap (Rest),Match
+237,"Biogen, Inc",BIIB,0.072001,Small-Cap (Rest),0,Dominant Market Leaders,0.4636,0.6632,Small-Cap (Rest),Match
+238,LSI Logic Corp,AVGO,0.071001,Small-Cap (Rest),0,Dominant Market Leaders,0.4619,0.617,Small-Cap (Rest),Match
+239,Weyerhaeuser Co,WY,0.070001,Small-Cap (Rest),0,Dominant Market Leaders,0.3095,-1.0098,Small-Cap (Rest),Match
+240,USX-Marathon Group,MPC,0.070001,Small-Cap (Rest),0,Dominant Market Leaders,0.3807,-0.2501,Small-Cap (Rest),Match
+241,"Albertson's, Inc",ACI,0.070001,Small-Cap (Rest),0,Dominant Market Leaders,0.3943,-0.2192,Small-Cap (Rest),Match
+242,"Marriott International, Inc",MAR,0.069001,Small-Cap (Rest),0,Dominant Market Leaders,0.3572,-0.3882,Small-Cap (Rest),Match
+243,Burlington Northern Santa Fe Corp,BRK.B,0.069001,Small-Cap (Rest),0,Dominant Market Leaders,0.4948,1.1311,Small-Cap (Rest),Match
+244,"Mckesson HBOC, Inc",MCK,0.069001,Small-Cap (Rest),0,Dominant Market Leaders,0.4065,-0.2497,Small-Cap (Rest),Match
+245,Unocal Corp,CVX,0.068001,Small-Cap (Rest),0,Dominant Market Leaders,0.4493,-0.1423,Small-Cap (Rest),Match
+246,Wrigley (Wm) Jr Co,WWY,0.068001,Small-Cap (Rest),0,Dominant Market Leaders,0.4229,-0.2497,Small-Cap (Rest),Match
+247,Entergy Corp,ETR,0.068001,Small-Cap (Rest),0,Dominant Market Leaders,0.4542,-0.1574,Small-Cap (Rest),Match
+248,Delphi Automotive Systems Corp,APTV,0.068001,Small-Cap (Rest),0,Dominant Market Leaders,0.4588,0.372,Small-Cap (Rest),Match
+249,"Apple Computer, Inc",AAPL,0.067001,Small-Cap (Rest),0,Dominant Market Leaders,0.5194,0.5408,Small-Cap (Rest),Match
+250,Golden West Financial Corp,WFC,0.066001,Small-Cap (Rest),0,Dominant Market Leaders,0.4203,-0.3724,Small-Cap (Rest),Match
+251,Masco Corp,MAS,0.066001,Small-Cap (Rest),0,Dominant Market Leaders,0.496,-0.1266,Small-Cap (Rest),Match
+252,"Air Products & Chemicals, Inc",APD,0.066001,Small-Cap (Rest),0,Dominant Market Leaders,0.4163,-0.4182,Small-Cap (Rest),Match
+253,Loews Corp,L,0.065001,Small-Cap (Rest),0,Dominant Market Leaders,0.3529,-1.7378,Small-Cap (Rest),Match
+254,"Aetna, Inc",CVS,0.065001,Small-Cap (Rest),0,Dominant Market Leaders,0.5171,-0.1263,Small-Cap (Rest),Match
+255,Occidental Petroleum Corp,OXY,0.064001,Small-Cap (Rest),0,Dominant Market Leaders,0.4624,-0.3567,Small-Cap (Rest),Match
+256,Cendant Corp,HOUS,0.063001,Small-Cap (Rest),0,Dominant Market Leaders,0.6119,0.6485,Small-Cap (Rest),Match
+257,Deere & Co,DE,0.062001,Small-Cap (Rest),0,Dominant Market Leaders,0.4733,-0.9321,Small-Cap (Rest),Match
+258,"Burlington Resources, Inc",COP,0.062001,Small-Cap (Rest),0,Dominant Market Leaders,0.491,-0.3567,Small-Cap (Rest),Match
+259,"People Soft, Inc",ORCL,0.061001,Small-Cap (Rest),0,Dominant Market Leaders,0.6228,0.5872,Small-Cap (Rest),Match
+260,Kla-Tencor Corp,KLAC,0.061001,Small-Cap (Rest),0,Dominant Market Leaders,0.6317,0.6027,Small-Cap (Rest),Match
+261,Devon Energy Corp,DVN,0.061001,Small-Cap (Rest),0,Dominant Market Leaders,0.5476,-0.2336,Small-Cap (Rest),Match
+262,"USA Education, Inc",SLM,0.060001,Small-Cap (Rest),0,Dominant Market Leaders,0.5553,-0.2489,Small-Cap (Rest),Match
+263,"Constellation EnergyGroup, Inc",CEG,0.059001,Small-Cap (Rest),0,Dominant Market Leaders,0.5143,-0.4332,Small-Cap (Rest),Match
+264,Hershey Foods Corp,HSY,0.059001,Small-Cap (Rest),0,Dominant Market Leaders,0.572,-0.2488,Small-Cap (Rest),Match
+265,Starbucks Corp,SBUX,0.058001,Small-Cap (Rest),0,Dominant Market Leaders,0.6819,0.6183,Small-Cap (Rest),Match
+266,"Advanced Micro Devices, Inc",AMD,0.058001,Small-Cap (Rest),0,Dominant Market Leaders,0.5488,-0.3869,Small-Cap (Rest),Match
+267,"Consolidated Edison, Inc",ED,0.058001,Small-Cap (Rest),0,Dominant Market Leaders,0.4868,-1.1463,Small-Cap (Rest),Match
+268,Apache Corp,APA,0.057001,Small-Cap (Rest),0,Dominant Market Leaders,0.6366,-0.141,Small-Cap (Rest),Match
+269,Ralston Purina Group,NSRGY,0.057001,Small-Cap (Rest),0,Dominant Market Leaders,0.7606,1.3323,Small-Cap (Rest),Match
+270,National Semiconductor Corp,TXN,0.056001,Small-Cap (Rest),0,Dominant Market Leaders,0.5825,-0.3866,Small-Cap (Rest),Match
+271,Danaher Corp,DHR,0.056001,Small-Cap (Rest),0,Dominant Market Leaders,0.6534,-0.1561,Small-Cap (Rest),Match
+272,Jefferson-Pilot Corp,LNC,0.056001,Small-Cap (Rest),0,Dominant Market Leaders,0.6223,-0.2788,Small-Cap (Rest),Match
+273,"MBIA, Inc",MBI,0.056001,Small-Cap (Rest),0,Dominant Market Leaders,0.6755,-0.1097,Small-Cap (Rest),Match
+274,"Bear Stearns Cos, Inc",JPM,0.055001,Small-Cap (Rest),0,Dominant Market Leaders,0.6348,-0.2939,Small-Cap (Rest),Match
+275,"PPG Industries, Inc",PPG,0.055001,Small-Cap (Rest),0,Dominant Market Leaders,0.648,-0.2631,Small-Cap (Rest),Match
+276,"Bed Bath & Beyond, Inc",BBBY,0.055001,Small-Cap (Rest),0,Dominant Market Leaders,0.7188,0.4967,Small-Cap (Rest),Match
+277,May Department Stores Co,M,0.054001,Small-Cap (Rest),0,Dominant Market Leaders,0.4833,-1.951,Small-Cap (Rest),Match
+278,Boston Scientific Corp,BSX,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.6644,-0.3089,Small-Cap (Rest),Match
+279,"Becton, Dickinson & Co",BDX,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.6687,-0.3088,Small-Cap (Rest),Match
+280,"New York Times Co (The), Class A",NYT,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.6286,-0.4622,Small-Cap (Rest),Match
+281,"Textron, Inc",TXT,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.7217,-0.1549,Small-Cap (Rest),Match
+282,"Coca-Cola Enterprises, Inc",CCEP,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.7436,0.436,Small-Cap (Rest),Match
+283,"TJX Cos, Inc (The)",TJX,0.053001,Small-Cap (Rest),0,Dominant Market Leaders,0.7036,-0.2467,Small-Cap (Rest),Match
+284,Unum Provident Corp,UNM,0.052001,Small-Cap (Rest),0,Dominant Market Leaders,0.712,-0.262,Small-Cap (Rest),Match
+285,"CP&L, Energy, Inc",DUK,0.052001,Small-Cap (Rest),0,Dominant Market Leaders,0.7251,-0.2311,Small-Cap (Rest),Match
+286,MGIC Investment Corp,MTG,0.052001,Small-Cap (Rest),0,Dominant Market Leaders,0.7161,-0.277,Small-Cap (Rest),Match
+287,"Staples, Inc",SPLS,0.051001,Small-Cap (Rest),0,Dominant Market Leaders,0.8443,0.6515,Small-Cap (Rest),Match
+288,Edison International,EIX,0.051001,Small-Cap (Rest),0,Dominant Market Leaders,0.7333,-0.2768,Small-Cap (Rest),Match
+289,Northrop Grumman Corp,NOC,0.051001,Small-Cap (Rest),0,Dominant Market Leaders,0.7331,-0.292,Small-Cap (Rest),Match
+290,Alcan Aluminum Ltd,RIO,0.050001,Small-Cap (Rest),0,Dominant Market Leaders,0.7594,-0.2459,Small-Cap (Rest),Match
+291,Rohm & Haas Co,DOW,0.050001,Small-Cap (Rest),0,Dominant Market Leaders,0.7814,-0.1843,Small-Cap (Rest),Match
+292,Fort James Corp,PRIVATE,0.050001,Small-Cap (Rest),3,Long-Tail Micro Holdings,1.7219,15.5726,Small-Cap (Rest),Match
+293,Kerr-McGee Corp,OXY,0.050001,Small-Cap (Rest),0,Dominant Market Leaders,0.7854,-0.1993,Small-Cap (Rest),Match
+294,First Energy Corp,FE,0.049001,Small-Cap (Rest),0,Dominant Market Leaders,0.7099,-1.0356,Small-Cap (Rest),Match
+295,"Biomet, Inc",ZBH,0.049001,Small-Cap (Rest),0,Dominant Market Leaders,0.8205,-0.1377,Small-Cap (Rest),Match
+296,"Watson Pharmaceuticals, Inc",TEVA,0.049001,Small-Cap (Rest),0,Dominant Market Leaders,0.8334,0.4225,Small-Cap (Rest),Match
+297,"IMS Health, Inc",IQV,0.049001,Small-Cap (Rest),0,Dominant Market Leaders,0.8111,-0.1987,Small-Cap (Rest),Match
+298,"Novellus Systems, Inc",LRCX,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8775,0.5149,Small-Cap (Rest),Match
+299,"Newell Rubbermaid, Inc",NWL,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.7974,-0.306,Small-Cap (Rest),Match
+300,"Teradyne, Inc",TER,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8415,-0.1676,Small-Cap (Rest),Match
+301,Amerada Hess Corp,HES,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8279,-0.2289,Small-Cap (Rest),Match
+302,Barrick Gold Corp,GOLD,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.9119,0.577,Small-Cap (Rest),Match
+303,PPL Corp,PPL,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8762,-0.0903,Small-Cap (Rest),Match
+304,Progressive Corp,PGR,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8449,-0.213,Small-Cap (Rest),Match
+305,Synovus Financial Corp,SNV,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.8224,-0.3049,Small-Cap (Rest),Match
+306,Convergys Corp,CNXC,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.9418,0.6238,Small-Cap (Rest),Match
+307,"Wellpoint Health Networks, Inc",ELV,0.048001,Small-Cap (Rest),0,Dominant Market Leaders,0.7952,-0.4274,Small-Cap (Rest),Match
+308,Summit Bancorp,BAC,0.047001,Small-Cap (Rest),0,Dominant Market Leaders,0.8796,-0.1816,Small-Cap (Rest),Match
+309,"Praxair, Inc",LIN,0.047001,Small-Cap (Rest),0,Dominant Market Leaders,0.8926,-0.1508,Small-Cap (Rest),Match
+310,Columbia Energy Group,NI,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.796,-1.0947,Small-Cap (Rest),Match
+311,Cincinnati Financial Corp,CINF,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.9418,0.4555,Small-Cap (Rest),Match
+312,"T Rowe Price Associates, Inc",TROW,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.9326,0.4096,Small-Cap (Rest),Match
+313,Rockwell International Corp,ROK,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.8614,-0.3806,Small-Cap (Rest),Match
+314,Ameren Corp,AEE,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.9365,-0.1347,Small-Cap (Rest),Match
+315,Norfolk Southern Corp,NSC,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.8962,-0.2881,Small-Cap (Rest),Match
+316,"Federated Department Stores, Inc",M,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.6919,-2.0681,Small-Cap (Rest),Match
+317,Dun & Bradstreet Corp,DNB,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,0.9043,-0.2877,Small-Cap (Rest),Match
+318,Tiffany & Co,LVMUY,0.045001,Small-Cap (Rest),0,Dominant Market Leaders,1.1079,1.462,Small-Cap (Rest),Match
+319,Dollar General Corp,DG,0.044001,Small-Cap (Rest),0,Dominant Market Leaders,0.8513,-1.0624,Small-Cap (Rest),Match
+320,Ingersoll-Rand Co,IR,0.044001,Small-Cap (Rest),0,Dominant Market Leaders,0.8643,-1.0315,Small-Cap (Rest),Match
+321,DTE Energy Co,DTE,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,0.9757,-0.1643,Small-Cap (Rest),Match
+322,Archer-Daniels-Midland Co,ADM,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,0.9265,-0.3483,Small-Cap (Rest),Match
+323,"Delta Air Lines, Inc",DAL,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,0.9527,-0.2714,Small-Cap (Rest),Match
+324,"Cabletron Systems, Inc",ENTU,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,1.0276,0.5038,Small-Cap (Rest),Match
+325,"Dow Jones & Co, Inc",NWSA,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,1.045,0.55,Small-Cap (Rest),Match
+326,"Charter One Financial, Inc",CFG,0.043001,Small-Cap (Rest),0,Dominant Market Leaders,0.9382,-0.3629,Small-Cap (Rest),Match
+327,Key Span Corp,NGG,0.042001,Small-Cap (Rest),0,Dominant Market Leaders,1.01,-0.1632,Small-Cap (Rest),Match
+328,CINergy Corp,DUK,0.042001,Small-Cap (Rest),0,Dominant Market Leaders,1.0184,-0.1477,Small-Cap (Rest),Match
+329,SouthTrust Corp,WFC,0.042001,Small-Cap (Rest),0,Dominant Market Leaders,1.0091,-0.1935,Small-Cap (Rest),Match
+330,Florida Progress Corp,DUK,0.042001,Small-Cap (Rest),0,Dominant Market Leaders,0.9865,-0.2855,Small-Cap (Rest),Match
+331,Avery Dennison Corp,AVY,0.041001,Small-Cap (Rest),0,Dominant Market Leaders,1.0097,-0.2546,Small-Cap (Rest),Match
+332,"Perkin Elmer, Inc",RVTY,0.041001,Small-Cap (Rest),0,Dominant Market Leaders,1.1023,0.5819,Small-Cap (Rest),Match
+333,Union Carbide Corp,DOW,0.040001,Small-Cap (Rest),0,Dominant Market Leaders,1.0325,-0.239,Small-Cap (Rest),Match
+334,Regions Financial Corp,RF,0.040001,Small-Cap (Rest),0,Dominant Market Leaders,0.939,-1.1059,Small-Cap (Rest),Match
+335,"TRW, Inc",NOC,0.039001,Small-Cap (Rest),0,Dominant Market Leaders,1.0955,-0.0851,Small-Cap (Rest),Match
+336,AMR Corp,AAL,0.039001,Small-Cap (Rest),0,Dominant Market Leaders,1.0994,-0.0849,Small-Cap (Rest),Match
+337,AmSouth Bancorp,RF,0.039001,Small-Cap (Rest),0,Dominant Market Leaders,0.9925,-0.9978,Small-Cap (Rest),Match
+338,"Lexmark International, Inc",LXK,0.039001,Small-Cap (Rest),0,Dominant Market Leaders,1.0274,-0.3609,Small-Cap (Rest),Match
+339,"Mattel, Inc",MAT,0.038001,Small-Cap (Rest),0,Dominant Market Leaders,1.1088,-0.1304,Small-Cap (Rest),Match
+340,Sapient Corp,PUBGY,0.038001,Small-Cap (Rest),0,Dominant Market Leaders,1.2678,1.4658,Small-Cap (Rest),Match
+341,CSX Corp,CSX,0.038001,Small-Cap (Rest),0,Dominant Market Leaders,1.1299,-0.0839,Small-Cap (Rest),Match
+342,"Circuit City Stores, Inc",CCTYQ,0.037001,Small-Cap (Rest),0,Dominant Market Leaders,1.2335,1.2819,Small-Cap (Rest),Match
+343,"BMC Software, Inc",BMC,0.037001,Small-Cap (Rest),0,Dominant Market Leaders,1.1089,-0.2217,Small-Cap (Rest),Match
+344,"CIT Group, Inc (The), Class A",FCNCA,0.037001,Small-Cap (Rest),0,Dominant Market Leaders,1.2191,1.2056,Small-Cap (Rest),Match
+345,"Johnson Controls, Inc",JCI,0.037001,Small-Cap (Rest),0,Dominant Market Leaders,1.0989,-0.2827,Small-Cap (Rest),Match
+346,"Ecolab, Inc",ECL,0.036001,Small-Cap (Rest),0,Dominant Market Leaders,1.1586,-0.129,Small-Cap (Rest),Match
+347,"Tricon Global Restaurants, Inc",YUM,0.036001,Small-Cap (Rest),0,Dominant Market Leaders,1.0781,-0.4206,Small-Cap (Rest),Match
+348,Tosco Corp,COP,0.036001,Small-Cap (Rest),0,Dominant Market Leaders,1.1707,-0.1132,Small-Cap (Rest),Match
+349,Thermo Electron Corp,AVT,0.036001,Small-Cap (Rest),0,Dominant Market Leaders,1.1302,-0.2666,Small-Cap (Rest),Match
+350,Eaton Corp,ETN,0.036001,Small-Cap (Rest),0,Dominant Market Leaders,1.1784,-0.1128,Small-Cap (Rest),Match
+351,Union Planters Corp,RF,0.034001,Small-Cap (Rest),0,Dominant Market Leaders,1.0862,-1.0565,Small-Cap (Rest),Match
+352,"Countrywide CreditIndustries, Inc",BAC,0.034001,Small-Cap (Rest),0,Dominant Market Leaders,1.1076,-0.4656,Small-Cap (Rest),Match
+353,Sempra Energy,SRE,0.034001,Small-Cap (Rest),0,Dominant Market Leaders,1.2002,-0.1583,Small-Cap (Rest),Match
+354,"Harcourt General, Inc",RELX,0.034001,Small-Cap (Rest),0,Dominant Market Leaders,1.2483,0.5248,Small-Cap (Rest),Match
+355,"Fortune Brands, Inc",FBIN,0.033001,Small-Cap (Rest),0,Dominant Market Leaders,1.2732,0.5557,Small-Cap (Rest),Match
+356,Pinnacle West Capital Corp,PNW,0.033001,Small-Cap (Rest),0,Dominant Market Leaders,1.1661,-0.3572,Small-Cap (Rest),Match
+357,"St Jude Medical Center, Inc",ABT,0.033001,Small-Cap (Rest),0,Dominant Market Leaders,1.1655,-0.3724,Small-Cap (Rest),Match
+358,Hilton Hotels Corp,HLT,0.033001,Small-Cap (Rest),0,Dominant Market Leaders,1.2092,-0.234,Small-Cap (Rest),Match
+359,Vulcan Materials Co,VMC,0.032001,Small-Cap (Rest),0,Dominant Market Leaders,1.2211,-0.2491,Small-Cap (Rest),Match
+360,Georgia-Pacific Corp,PRIVATE,0.032001,Small-Cap (Rest),3,Long-Tail Micro Holdings,2.1611,15.5079,Small-Cap (Rest),Match
+361,"GPU, Inc",FE,0.032001,Small-Cap (Rest),0,Dominant Market Leaders,1.1976,-0.8854,Small-Cap (Rest),Match
+362,Old Kent Financial Corp,FITB,0.032001,Small-Cap (Rest),0,Dominant Market Leaders,1.2943,0.4958,Small-Cap (Rest),Match
+363,Goodrich (BF) Co (The),RTX,0.032001,Small-Cap (Rest),0,Dominant Market Leaders,1.2227,-0.2943,Small-Cap (Rest),Match
+364,Ceridian Corp,DAY,0.031001,Small-Cap (Rest),0,Dominant Market Leaders,1.2793,-0.1558,Small-Cap (Rest),Match
+365,"Knight Ridder, Inc",MNI,0.031001,Small-Cap (Rest),0,Dominant Market Leaders,1.2608,-0.2324,Small-Cap (Rest),Match
+366,Sealed Air Corp,SEE,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.2911,-0.186,Small-Cap (Rest),Match
+367,"Equifax, Inc",EFX,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.3081,-0.1398,Small-Cap (Rest),Match
+368,Parker-Hannifin Corp,PH,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.1966,-1.0681,Small-Cap (Rest),Match
+369,"Brown-Forman Corp, Class B",BF.B,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.3332,0.4514,Small-Cap (Rest),Match
+370,Sabre Holdings Corp,SABR,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.3679,0.5591,Small-Cap (Rest),Match
+371,American Power Conversion Corp,SBGSY,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.4026,1.196,Small-Cap (Rest),Match
+372,"CenturyTel, Inc",LUMN,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.3931,0.6209,Small-Cap (Rest),Match
+373,"Tektronix, Inc",DHR,0.030001,Small-Cap (Rest),0,Dominant Market Leaders,1.3215,-0.1692,Small-Cap (Rest),Match
+374,"Citrix Systems, Inc",CTXS,0.029001,Small-Cap (Rest),0,Dominant Market Leaders,1.3963,0.56,Small-Cap (Rest),Match
+375,"Huntington Bancshares, Inc",HBAN,0.029001,Small-Cap (Rest),0,Dominant Market Leaders,1.369,0.4527,Small-Cap (Rest),Match
+376,"UST, Inc",MO,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.307,-0.8819,Small-Cap (Rest),Match
+377,Torchmark Corp,GL,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.284,-0.9738,Small-Cap (Rest),Match
+378,Sherwin-Williams Co,SHW,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.3453,-0.2447,Small-Cap (Rest),Match
+379,"Block (H&R), Inc",HRB,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.3622,-0.1984,Small-Cap (Rest),Match
+380,"Young & Rubicam, Inc",WPP,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.3481,-0.2596,Small-Cap (Rest),Match
+381,NCR Corp,VYX,0.028001,Small-Cap (Rest),0,Dominant Market Leaders,1.405,-0.0751,Small-Cap (Rest),Match
+382,"Toys ""R"" Us, Inc",TOYRF,0.027001,Small-Cap (Rest),0,Dominant Market Leaders,1.5471,1.4137,Small-Cap (Rest),Match
+383,Unisys Corp,UIS,0.027001,Small-Cap (Rest),0,Dominant Market Leaders,1.4134,-0.1206,Small-Cap (Rest),Match
+384,Genuine Parts Co,GPC,0.027001,Small-Cap (Rest),0,Dominant Market Leaders,1.3949,-0.1972,Small-Cap (Rest),Match
+385,SAFECO Corp,LBRDK,0.027001,Small-Cap (Rest),0,Dominant Market Leaders,1.5802,1.4912,Small-Cap (Rest),Match
+386,"Harrah's Entertainment, Inc",CZR,0.027001,Small-Cap (Rest),0,Dominant Market Leaders,1.3533,-0.3656,Small-Cap (Rest),Match
+387,"Novell, Inc",MFGP,0.026001,Small-Cap (Rest),0,Dominant Market Leaders,1.5226,0.6861,Small-Cap (Rest),Match
+388,Phelps Dodge Corp,FCX,0.026001,Small-Cap (Rest),0,Dominant Market Leaders,1.4198,-0.2115,Small-Cap (Rest),Match
+389,"Cooper Industries, Inc",COO,0.026001,Small-Cap (Rest),0,Dominant Market Leaders,1.4012,-0.288,Small-Cap (Rest),Match
+390,Dana Corp,DAN,0.025001,Small-Cap (Rest),0,Dominant Market Leaders,1.4779,-0.088,Small-Cap (Rest),Match
+391,"Leggett & Platt, Inc",LEG,0.025001,Small-Cap (Rest),0,Dominant Market Leaders,1.4327,-0.2567,Small-Cap (Rest),Match
+392,"JC Penney Co, Inc",CPPRQ,0.025001,Small-Cap (Rest),0,Dominant Market Leaders,1.6091,1.4009,Small-Cap (Rest),Match
+393,"Mallinckrodt, Inc",MNK,0.025001,Small-Cap (Rest),0,Dominant Market Leaders,1.4532,-0.2102,Small-Cap (Rest),Match
+394,"Placer Dome, Inc",GOLD,0.025001,Small-Cap (Rest),0,Dominant Market Leaders,1.5409,0.6111,Small-Cap (Rest),Match
+395,Compuware Corp,CPWR,0.024,Small-Cap (Rest),0,Dominant Market Leaders,1.5694,0.6422,Small-Cap (Rest),Match
+396,RR Donnelley & Sons Co,RRD,0.024,Small-Cap (Rest),0,Dominant Market Leaders,1.4577,-0.2861,Small-Cap (Rest),Match
+397,"Willamette Industries, Inc",WY,0.024,Small-Cap (Rest),0,Dominant Market Leaders,1.3637,-1.1529,Small-Cap (Rest),Match
+398,Healthsouth Corp,EHC,0.024,Small-Cap (Rest),0,Dominant Market Leaders,1.4914,-0.1935,Small-Cap (Rest),Match
+399,CMS Energy Corp,CMS,0.024,Small-Cap (Rest),0,Dominant Market Leaders,1.4993,-0.1779,Small-Cap (Rest),Match
+400,Inco Ltd,VALE,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.6303,0.7357,Small-Cap (Rest),Match
+401,Parametric Technology Corp,PTC,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.4742,-0.3461,Small-Cap (Rest),Match
+402,"Autozone, Inc",AZO,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.5354,-0.1463,Small-Cap (Rest),Match
+403,K-Mart Corp,SHLDQ,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.7073,1.496,Small-Cap (Rest),Match
+404,"ITT Industries, Inc",ITT,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.5158,-0.2379,Small-Cap (Rest),Match
+405,Sigma-Aldrich Corp,MRK.DE,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.763,2.1947,Small-Cap (Rest),Match
+406,Eastman Chemical Co,EMN,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.5228,-0.2375,Small-Cap (Rest),Match
+407,Whirlpool Corp,WHR,0.023,Small-Cap (Rest),0,Dominant Market Leaders,1.5485,-0.1605,Small-Cap (Rest),Match
+408,VF Corp,VFC,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.6003,-0.0525,Small-Cap (Rest),Match
+409,Goodyear Tire & Rubber Co (The),GT,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.4176,-1.2265,Small-Cap (Rest),Match
+410,Black & Decker Corp,SWK,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.5541,-0.2363,Small-Cap (Rest),Match
+411,"Rowan Cos, Inc",VAL,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.5798,-0.1593,Small-Cap (Rest),Match
+412,Newmont Mining Corp,NEM,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.5611,-0.2358,Small-Cap (Rest),Match
+413,"PACCAR, Inc",PCAR,0.022,Small-Cap (Rest),0,Dominant Market Leaders,1.6798,0.6929,Small-Cap (Rest),Match
+414,"Niagara Mohawk Holdings, Inc",NGG,0.021,Small-Cap (Rest),0,Dominant Market Leaders,1.546,-0.3733,Small-Cap (Rest),Match
+415,Westvaco Corp,SW,0.021,Small-Cap (Rest),0,Dominant Market Leaders,1.5363,-0.9484,Small-Cap (Rest),Match
+416,"Darden Restaurants, Inc",DRI,0.02,Small-Cap (Rest),0,Dominant Market Leaders,1.5939,-0.2957,Small-Cap (Rest),Match
+417,Nucor Corp,NUE,0.02,Small-Cap (Rest),0,Dominant Market Leaders,1.655,-0.0959,Small-Cap (Rest),Match
+418,"Office Depot, Inc",ODP,0.02,Small-Cap (Rest),0,Dominant Market Leaders,1.6274,-0.2031,Small-Cap (Rest),Match
+419,Pall Corp,DHR,0.02,Small-Cap (Rest),0,Dominant Market Leaders,1.6663,-0.08,Small-Cap (Rest),Match
+420,Mead Corp,SW,0.019,Small-Cap (Rest),0,Dominant Market Leaders,1.6096,-0.8851,Small-Cap (Rest),Match
+421,"Ashland, Inc",ASH,0.019,Small-Cap (Rest),0,Dominant Market Leaders,1.6794,-0.1253,Small-Cap (Rest),Match
+422,"WW Grainger, Inc",GWW,0.019,Small-Cap (Rest),0,Dominant Market Leaders,1.6651,-0.1864,Small-Cap (Rest),Match
+423,"Conseco, Inc",CNO,0.019,Small-Cap (Rest),0,Dominant Market Leaders,1.6863,-0.1248,Small-Cap (Rest),Match
+424,Maytag Corp,WHR,0.019,Small-Cap (Rest),0,Dominant Market Leaders,1.6941,-0.1092,Small-Cap (Rest),Match
+425,"Coors (Adolph) Co, ClassB",TAP,0.018,Small-Cap (Rest),0,Dominant Market Leaders,1.6559,-0.3235,Small-Cap (Rest),Match
+426,Fluor Corp,FLR,0.018,Small-Cap (Rest),0,Dominant Market Leaders,1.7259,-0.093,Small-Cap (Rest),Match
+427,"Sunoco, Inc",SUN,0.018,Small-Cap (Rest),0,Dominant Market Leaders,1.7248,-0.1081,Small-Cap (Rest),Match
+428,Millipore Corp,MRK.DE,0.018,Small-Cap (Rest),0,Dominant Market Leaders,1.9542,2.2631,Small-Cap (Rest),Match
+429,"Wendy's International, Inc",WEN,0.017,Small-Cap (Rest),0,Dominant Market Leaders,1.6866,-0.3375,Small-Cap (Rest),Match
+430,Andrew Corp,COMM,0.017,Small-Cap (Rest),0,Dominant Market Leaders,1.8363,0.6988,Small-Cap (Rest),Match
+431,"CR Bard, Inc",BDX,0.017,Small-Cap (Rest),0,Dominant Market Leaders,1.7555,-0.122,Small-Cap (Rest),Match
+432,"Liz Claiborne, Inc",TPR,0.017,Small-Cap (Rest),0,Dominant Market Leaders,1.7322,-0.2139,Small-Cap (Rest),Match
+433,"Adaptec, Inc",MCHP,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.8647,0.6847,Small-Cap (Rest),Match
+434,Engelhard Corp,BASFY,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.939,1.4599,Small-Cap (Rest),Match
+435,Stanley Works (The),SWK,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.7606,-0.228,Small-Cap (Rest),Match
+436,FMC Corp,FMC,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.8127,-0.0589,Small-Cap (Rest),Match
+437,"US Airways Group, Inc",AAL,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.7584,-0.2582,Small-Cap (Rest),Match
+438,"Nordstrom, Inc",JWN,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.7928,-0.1505,Small-Cap (Rest),Match
+439,"Bausch & Lomb, Inc",BLCO,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.8581,0.594,Small-Cap (Rest),Match
+440,Visteon Corp,VC,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.7286,-0.925,Small-Cap (Rest),Match
+441,"Temple-Inland, Inc",IP,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.7053,-1.0169,Small-Cap (Rest),Match
+442,"Supervalu, Inc",UNFI,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.8859,0.6562,Small-Cap (Rest),Match
+443,"Hasbro, Inc",HAS,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.8228,-0.1032,Small-Cap (Rest),Match
+444,"Winn-Dixie Stores, Inc",AD,0.016,Small-Cap (Rest),0,Dominant Market Leaders,1.6975,-1.0775,Small-Cap (Rest),Match
+445,Navistar International Corp,TRATON,0.015,Small-Cap (Rest),0,Dominant Market Leaders,2.0218,2.0692,Small-Cap (Rest),Match
+446,Centex Corp,PHM,0.015,Small-Cap (Rest),0,Dominant Market Leaders,1.8569,-0.1019,Small-Cap (Rest),Match
+447,"International Flavors & Fragrances, Inc",IFF,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.7615,-0.531,Small-Cap (Rest),Match
+448,"Allied Waste Industries, Inc",RSG,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.8136,-0.3618,Small-Cap (Rest),Match
+449,Eastern Enterprises,KMI,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.8569,-0.2234,Small-Cap (Rest),Match
+450,Pactiv Corp,PTVE,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.9754,0.7054,Small-Cap (Rest),Match
+451,"Humana, Inc",HUM,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.8989,-0.1,Small-Cap (Rest),Match
+452,"Bemis Co, Inc",AMBP,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.9731,0.6752,Small-Cap (Rest),Match
+453,Quintiles Transnational Corp,IQV,0.014,Small-Cap (Rest),0,Dominant Market Leaders,1.8301,-0.3606,Small-Cap (Rest),Match
+454,Great Lakes Chemical Corp,LNXSF,0.013,Small-Cap (Rest),0,Dominant Market Leaders,2.0336,1.2978,Small-Cap (Rest),Match
+455,Brunswick Corp,BC,0.013,Small-Cap (Rest),0,Dominant Market Leaders,1.8464,-0.9501,Small-Cap (Rest),Match
+456,"NICOR, Inc",SO,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.8968,-0.8876,Small-Cap (Rest),Match
+457,"Alberto-Culver Co, Class B",UL,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.829,-1.133,Small-Cap (Rest),Match
+458,"Manor Care, Inc",HCR,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.9608,-0.1582,Small-Cap (Rest),Match
+459,Boise Cascade Corp,BCC,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.9507,-0.204,Small-Cap (Rest),Match
+460,"Allegheny Technologies, Inc",ATI,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.914,-0.3419,Small-Cap (Rest),Match
+461,"Hercules, Inc",ASH,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.9794,-0.1267,Small-Cap (Rest),Match
+462,Meredith Corp,IAC,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.9826,-0.1264,Small-Cap (Rest),Match
+463,"Autodesk, Inc",ADSK,0.012,Small-Cap (Rest),0,Dominant Market Leaders,2.0656,0.6795,Small-Cap (Rest),Match
+464,Deluxe Corp,DLX,0.012,Small-Cap (Rest),0,Dominant Market Leaders,1.998,-0.0952,Small-Cap (Rest),Match
+465,Consolidated Stores Corp,BIGGQ,0.012,Small-Cap (Rest),0,Dominant Market Leaders,2.1031,1.3167,Small-Cap (Rest),Match
+466,"Crown Cork & Seal Co, Inc",CCK,0.011,Small-Cap (Rest),0,Dominant Market Leaders,1.9741,-0.3088,Small-Cap (Rest),Match
+467,Crane Co,CR,0.011,Small-Cap (Rest),0,Dominant Market Leaders,1.973,-0.8532,Small-Cap (Rest),Match
+468,"Owens-Illinois, Inc",OI,0.011,Small-Cap (Rest),0,Dominant Market Leaders,1.9274,-1.0218,Small-Cap (Rest),Match
+469,Homestake Mining Co,GOLD,0.011,Small-Cap (Rest),0,Dominant Market Leaders,2.0901,0.5898,Small-Cap (Rest),Match
+470,USX-US Steel Group,X,0.011,Small-Cap (Rest),0,Dominant Market Leaders,1.8585,-1.8116,Small-Cap (Rest),Match
+471,"Snap-on, Inc",SNA,0.01,Small-Cap (Rest),0,Dominant Market Leaders,2.0824,-0.1068,Small-Cap (Rest),Match
+472,Freeport-McMoran Copper & Gold,FCX,0.01,Small-Cap (Rest),0,Dominant Market Leaders,2.0058,-0.383,Small-Cap (Rest),Match
+473,"Cummins Engine Co, Inc",CMI,0.01,Small-Cap (Rest),0,Dominant Market Leaders,2.0444,-0.2599,Small-Cap (Rest),Match
+474,Pulte Corp,PHM,0.01,Small-Cap (Rest),0,Dominant Market Leaders,2.1009,-0.0754,Small-Cap (Rest),Match
+475,Kaufman & Broad Home Corp,KBH,0.01,Small-Cap (Rest),0,Dominant Market Leaders,2.0375,-0.3054,Small-Cap (Rest),Match
+476,"ONEOK, Inc",OKE,0.009,Small-Cap (Rest),0,Dominant Market Leaders,2.1453,-0.0736,Small-Cap (Rest),Match
+477,Peoples Energy Corp,TEG,0.009,Small-Cap (Rest),0,Dominant Market Leaders,2.1085,-0.2116,Small-Cap (Rest),Match
+478,"Ryder System, Inc",R,0.009,Small-Cap (Rest),0,Dominant Market Leaders,1.961,-1.792,Small-Cap (Rest),Match
+479,"American Greetings Corp, Class A",AM,0.009,Small-Cap (Rest),0,Dominant Market Leaders,1.9774,-1.2164,Small-Cap (Rest),Match
+480,Thomas & Betts Corp,ABB,0.008,Small-Cap (Rest),0,Dominant Market Leaders,2.1603,-0.2094,Small-Cap (Rest),Match
+481,Louisiana-Pacific Corp,LPX,0.008,Small-Cap (Rest),0,Dominant Market Leaders,2.1501,-0.2552,Small-Cap (Rest),Match
+482,"Dillard's, Inc, Class A",DDS,0.008,Small-Cap (Rest),0,Dominant Market Leaders,2.1488,-0.2703,Small-Cap (Rest),Match
+483,Reebok International Ltd,ADDYY,0.008,Small-Cap (Rest),0,Dominant Market Leaders,2.307,1.3259,Small-Cap (Rest),Match
+484,Tupperware Corp,TUPBQ,0.007,Small-Cap (Rest),0,Dominant Market Leaders,2.3978,1.466,Small-Cap (Rest),Match
+485,Ball Corp,BALL,0.007,Small-Cap (Rest),0,Dominant Market Leaders,2.3477,0.7528,Small-Cap (Rest),Match
+486,Potlatch Corp,PCH,0.007,Small-Cap (Rest),0,Dominant Market Leaders,2.2533,-0.1141,Small-Cap (Rest),Match
+487,Timken Co,TKR,0.007,Small-Cap (Rest),0,Dominant Market Leaders,2.2742,-0.0524,Small-Cap (Rest),Match
+488,Briggs & Stratton Corp,BGGSQ,0.006,Small-Cap (Rest),0,Dominant Market Leaders,2.4338,1.3616,Small-Cap (Rest),Match
+489,"Worthington Industries, Inc",WOR,0.006,Small-Cap (Rest),0,Dominant Market Leaders,2.2552,-0.3263,Small-Cap (Rest),Match
+490,"National Service Industries, Inc",AYI,0.006,Small-Cap (Rest),0,Dominant Market Leaders,2.2361,-0.4028,Small-Cap (Rest),Match
+491,Cooper Tire & Rubber Co,GT,0.006,Small-Cap (Rest),0,Dominant Market Leaders,2.1994,-1.07,Small-Cap (Rest),Match
+492,Longs Drug Stores Corp,CVS,0.006,Small-Cap (Rest),0,Dominant Market Leaders,2.2866,-0.2487,Small-Cap (Rest),Match
+493,"McDermott International, Inc",MCDIF,0.005,Small-Cap (Rest),0,Dominant Market Leaders,2.487,1.2731,Small-Cap (Rest),Match
+494,Polaroid Corp,DELISTED,0.005,Small-Cap (Rest),3,Long-Tail Micro Holdings,3.1067,10.1955,Small-Cap (Rest),Match
+495,Russell Corp,BRK.A,0.004,Small-Cap (Rest),0,Dominant Market Leaders,2.6424,1.5224,Small-Cap (Rest),Match
+496,"Springs Industries, Inc",PRIVATE,0.004,Small-Cap (Rest),3,Long-Tail Micro Holdings,3.3778,15.5145,Small-Cap (Rest),Match
+497,Grace (WR) & Co,SBEV,0.004,Small-Cap (Rest),0,Dominant Market Leaders,2.5554,0.6712,Small-Cap (Rest),Match
+498,"Armstrong Holdings, Inc",AWI,0.004,Small-Cap (Rest),0,Dominant Market Leaders,2.4431,-0.257,Small-Cap (Rest),Match
+499,Bethlehem Steel Corp,MT,0.003,Small-Cap (Rest),0,Dominant Market Leaders,2.48,-1.0124,Small-Cap (Rest),Match
